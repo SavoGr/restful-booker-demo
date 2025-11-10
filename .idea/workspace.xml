@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f5f036a2-fe5f-4888-b461-bca77b0ac369" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/client/AuthClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/client/BookingClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/models/AuthRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/models/AuthResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/models/Booking.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/models/BookingDates.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/models/BookingResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/utils/BookingDataUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/booker/demo/utils/JsonDataReader.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/booker/demo/tests/BaseTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/com/booker/demo/tests/BookingTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/bookingData.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/resources/getBookingByIdData.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="35CuL58XRj8k4raYSlXSLSJ7qpC" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "last_opened_file_path": "C:/Users/Peaq/booker-demo/src/test/resources",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Peaq\booker-demo\src\test\resources" />
+      <recent name="C:\Users\Peaq\booker-demo\src\main\java\com\booker\demo\data" />
+      <recent name="C:\Users\Peaq\booker-demo\src\test\java" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Peaq\booker-demo\src\test" />
+      <recent name="C:\Users\Peaq\booker-demo\src\main\resources" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="demo" />
+    </key>
+  </component>
+  <component name="RunManager" selected="TestNG.BookingTests">
+    <configuration name="BookingTests" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="booker-demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.booker.demo.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.booker.demo.tests" />
+      <option name="MAIN_CLASS_NAME" value="com.booker.demo.tests.BookingTests" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookingTests.testGetBookingById" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="booker-demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.booker.demo.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.booker.demo.tests" />
+      <option name="MAIN_CLASS_NAME" value="com.booker.demo.tests.BookingTests" />
+      <option name="METHOD_NAME" value="testGetBookingById" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookingTests.testGetBookingById404" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="booker-demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.booker.demo.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.booker.demo.tests" />
+      <option name="MAIN_CLASS_NAME" value="com.booker.demo.tests.BookingTests" />
+      <option name="METHOD_NAME" value="testGetBookingById404" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookingTests.testUpdateBooking404" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="booker-demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.booker.demo.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.booker.demo.tests" />
+      <option name="MAIN_CLASS_NAME" value="com.booker.demo.tests.BookingTests" />
+      <option name="METHOD_NAME" value="testUpdateBooking404" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CreateAndUpdateBookingTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="booker-demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.booker.demo.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.booker.demo.tests" />
+      <option name="MAIN_CLASS_NAME" value="com.booker.demo.tests.CreateAndUpdateBookingTest" />
+      <option name="METHOD_NAME" value="testCreateAndGetBooking" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.BookingTests" />
+        <item itemvalue="TestNG.BookingTests.testGetBookingById" />
+        <item itemvalue="TestNG.BookingTests.testUpdateBooking404" />
+        <item itemvalue="TestNG.BookingTests.testGetBookingById404" />
+        <item itemvalue="TestNG.CreateAndUpdateBookingTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f5f036a2-fe5f-4888-b461-bca77b0ac369" name="Changes" comment="" />
+      <created>1762626315454</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762626315454</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

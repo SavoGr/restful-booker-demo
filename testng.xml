@@ -1,0 +1,11 @@
+<suite name="BookerDemo Suite">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="BookingTests">
+        <packages>
+            <package name="com.booker.demo.tests"/>
+        </packages>
+    </test>
+</suite>
